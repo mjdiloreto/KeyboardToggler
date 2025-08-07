@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.example.keyboardtoggler</string>
+    <key>CFBundleName</key>
+    <string>KeyboardToggler</string>
+    <key>CFBundleDisplayName</key>
+    <string>Keyboard Toggler</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleExecutable</key>
+    <string>KeyboardToggler</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    
+    <!-- Important! Allow running as a background/agent app -->
+    <key>LSUIElement</key>
+    <true/>
+    
+    <!-- Privacy descriptions required by macOS -->
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2025 Your Company. All rights reserved.</string>
+    
+    <!-- Privacy description for accessibility access -->
+    <key>NSAccessibilityUsageDescription</key>
+    <string>This app needs to control keyboard input to toggle keyboard on and off.</string>
+    
+    <!-- Indicate that app needs accessibility permissions -->
+    <key>NSAppleEventsUsageDescription</key>
+    <string>This app needs to control keyboard input.</string>
+</dict>
+</plist>
